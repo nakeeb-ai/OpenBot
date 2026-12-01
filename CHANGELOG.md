@@ -8,6 +8,14 @@ Newest first. `Unreleased` is what is on `main` and not yet tagged.
 
 ## Unreleased
 
+- **Sign in with Cloudflare.** OpenBot Desktop's AI screen, and Settings inside Desktop, have a
+  Cloudflare row. Signing in connects the Cloudflare account you choose, and Bots' model calls go
+  through that account's AI Gateway and are billed to its AI Gateway credits, so one sign-in reaches
+  OpenAI's, Anthropic's, Google's and Workers AI's models with no provider key. A model is named as
+  the gateway names it (`openai/gpt-5.5`). An account with no credits loaded cannot answer. The row
+  is in OpenBot Desktop only; a plain browser does not list it. A build can use its own Cloudflare
+  OAuth client (`OPENBOT_CLOUDFLARE_MODEL_OAUTH_CLIENT_ID`, see `desktop/PROVIDER_OAUTH.md`). The API's `AiConnectionProvider` gains `cloudflare`, which takes `oauth`.
+
 ## 1.2.5
 
 **Before upgrading.**
