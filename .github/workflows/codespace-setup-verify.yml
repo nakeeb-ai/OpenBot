@@ -1,0 +1,68 @@
+name: Codespace setup verification
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/codespace-setup-verify.yml'
+      - 'setup.sh'
+      - 'scripts/health-check.sh'
+      - 'scripts/start-openbot.sh'
+      - '.devcontainer/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: codespace-setup-verify
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Run the full Codespace setup (same script the devcontainer runs)
+        run: bash setup.sh
+        env:
+          CI: 'true'
+
+      - name: Wait for OpenBot services (up to 10 minutes)
+        if: always()
+        run: |
+          for i in $(seq 1 60); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 3 http://localhost:3010 || echo 000)
+            echo "attempt $i: app HTTP $code"
+            [ "$code" != "000" ] && break
+            sleep 10
+          done
+
+      - name: Final health check
+        if: always()
+        run: bash scripts/health-check.sh
+
+      - name: Collect reports
+        if: always()
+        run: |
+          mkdir -p reports
+          [ -f SETUP_REPORT.md ] && cp SETUP_REPORT.md reports/SETUP_REPORT-latest.md
+          [ -f setup.log ] && cp setup.log reports/setup-log-latest.txt
+          [ -f openbot-start.log ] && cp openbot-start.log reports/openbot-start-log-latest.txt
+          ls -la reports || true
+
+      - name: Commit and push the report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          git diff --cached --quiet && echo "No report changes" && exit 0
+          git commit -m "CI: Codespace setup verification report [skip ci]"
+          git push
