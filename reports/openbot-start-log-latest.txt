@@ -1,0 +1,6 @@
+[2mGenerated MANAGED_AGENT_TOKEN and wrote it to .env.[0m
+[2mGenerated AGENT_TOOL_TOKEN and wrote it to .env.[0m
+[2mGenerated OPENBOT_INSTALL_TOKEN and wrote it to .env.[0m
+
+OpenBot
+=======
