@@ -128,6 +128,15 @@ else
   warn "No model key found in the Codespace environment. Add OPENAI_API_KEY (or ANTHROPIC_API_KEY) as a Codespace secret, then re-run: bash setup.sh"
 fi
 
+# Optional OpenAI-compatible endpoint settings and extra provider keys (values never printed).
+# Works with OpenRouter, Groq, NVIDIA NIM, Hugging Face router, or any /v1 gateway:
+#   OPENAI_BASE_URL=https://openrouter.ai/api/v1   BOT_MODEL=provider/model-name
+for k in OPENAI_BASE_URL BOT_MODEL OPENROUTER_API_KEY GROQ_API_KEY NVIDIA_API_KEY HF_TOKEN MISTRAL_API_KEY; do
+  if [ -n "${!k:-}" ]; then
+    add_env "$k" "${!k}"
+  fi
+done
+
 # ---------------------------------------------------------------------------
 # 6. Install dependencies and build
 # ---------------------------------------------------------------------------
