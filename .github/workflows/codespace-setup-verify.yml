@@ -29,20 +29,22 @@ jobs:
         with:
           bun-version: latest
 
-      - name: Run the full Codespace setup (same script the devcontainer runs)
-        run: bash setup.sh
+      - name: Install everything (same script the devcontainer runs, without starting)
+        run: SKIP_OPENBOT_START=1 bash setup.sh
         env:
           CI: 'true'
 
-      - name: Wait for OpenBot services (up to 10 minutes)
-        if: always()
+      - name: Start OpenBot and wait for services (kept in one step)
         run: |
+          nohup bash scripts/start.sh > openbot-start.log 2>&1 < /dev/null &
           for i in $(seq 1 60); do
-            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 3 http://localhost:3010 || echo 000)
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 3 http://localhost:3010 || true)
+            code=${code:-000}
             echo "attempt $i: app HTTP $code"
-            [ "$code" != "000" ] && break
+            if [ "$code" != "000" ]; then break; fi
             sleep 10
           done
+          exit 0
 
       - name: Final health check
         if: always()
