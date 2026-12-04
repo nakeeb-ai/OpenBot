@@ -1,0 +1,15 @@
+{
+  "name": "OpenBot + Hermes Agent",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [3010, 3001, 4100],
+  "portsAttributes": {
+    "3010": { "label": "OpenBot app (Vite UI)", "onAutoForward": "openBrowser" },
+    "3001": { "label": "OpenBot API server", "onAutoForward": "silent" },
+    "4100": { "label": "OpenBot agent-computer (Chromium)", "onAutoForward": "silent" }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteUser": "codespace"
+}

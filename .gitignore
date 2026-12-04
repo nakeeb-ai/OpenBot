@@ -62,3 +62,11 @@ extension/**/*.pem
 
 # The folder scripts/start.sh mounts into the server's container for a model sign-in file.
 .openbot/
+
+# --- OpenBot + Hermes Codespace setup kit (added by the setup) ---
+/hermes-agent/
+*.log
+openbot.pid
+SETUP_REPORT.md
+.openbot-installation-id
+.env.openbot-installation-id
