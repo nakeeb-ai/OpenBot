@@ -1,5 +1,5 @@
 
-==> OpenBot + Hermes Codespace setup starting: 2026-12-04T19:15:24Z
+==> OpenBot + Hermes Codespace setup starting: 2026-12-04T22:09:21Z
 
 ==> Checking base tools
 [OK]   git: git version 2.56.1
@@ -12,10 +12,10 @@
 
 ==> Cloning https://github.com/NousResearch/hermes-agent.git
 Cloning into '/home/runner/work/OpenBot/OpenBot/hermes-agent'...
-Updating files:  58% (17110/29286)Updating files:  59% (17279/29286)Updating files:  60% (17572/29286)Updating files:  61% (17865/29286)Updating files:  62% (18158/29286)Updating files:  63% (18451/29286)Updating files:  64% (18744/29286)Updating files:  65% (19036/29286)Updating files:  66% (19329/29286)Updating files:  67% (19622/29286)Updating files:  68% (19915/29286)Updating files:  69% (20208/29286)Updating files:  70% (20501/29286)Updating files:  71% (20794/29286)Updating files:  72% (21086/29286)Updating files:  73% (21379/29286)Updating files:  74% (21672/29286)Updating files:  75% (21965/29286)Updating files:  76% (22258/29286)Updating files:  77% (22551/29286)Updating files:  78% (22844/29286)Updating files:  79% (23136/29286)Updating files:  80% (23429/29286)Updating files:  81% (23722/29286)Updating files:  82% (24015/29286)Updating files:  83% (24308/29286)Updating files:  84% (24601/29286)Updating files:  85% (24894/29286)Updating files:  86% (25186/29286)Updating files:  87% (25479/29286)Updating files:  88% (25772/29286)Updating files:  89% (26065/29286)Updating files:  90% (26358/29286)Updating files:  91% (26651/29286)Updating files:  92% (26944/29286)Updating files:  93% (27236/29286)Updating files:  94% (27529/29286)Updating files:  95% (27822/29286)Updating files:  96% (28115/29286)Updating files:  97% (28408/29286)Updating files:  98% (28701/29286)Updating files:  99% (28994/29286)Updating files: 100% (29286/29286)Updating files: 100% (29286/29286), done.
+Updating files:  44% (13123/29311)Updating files:  45% (13190/29311)Updating files:  46% (13484/29311)Updating files:  47% (13777/29311)Updating files:  48% (14070/29311)Updating files:  49% (14363/29311)Updating files:  50% (14656/29311)Updating files:  51% (14949/29311)Updating files:  52% (15242/29311)Updating files:  53% (15535/29311)Updating files:  54% (15828/29311)Updating files:  55% (16122/29311)Updating files:  56% (16415/29311)Updating files:  57% (16708/29311)Updating files:  58% (17001/29311)Updating files:  59% (17294/29311)Updating files:  60% (17587/29311)Updating files:  61% (17880/29311)Updating files:  62% (18173/29311)Updating files:  63% (18466/29311)Updating files:  64% (18760/29311)Updating files:  65% (19053/29311)Updating files:  66% (19346/29311)Updating files:  67% (19639/29311)Updating files:  68% (19932/29311)Updating files:  69% (20225/29311)Updating files:  70% (20518/29311)Updating files:  71% (20811/29311)Updating files:  72% (21104/29311)Updating files:  73% (21398/29311)Updating files:  74% (21691/29311)Updating files:  75% (21984/29311)Updating files:  76% (22277/29311)Updating files:  77% (22570/29311)Updating files:  78% (22863/29311)Updating files:  79% (23156/29311)Updating files:  80% (23449/29311)Updating files:  81% (23742/29311)Updating files:  82% (24036/29311)Updating files:  83% (24329/29311)Updating files:  84% (24622/29311)Updating files:  85% (24915/29311)Updating files:  86% (25208/29311)Updating files:  87% (25501/29311)Updating files:  88% (25794/29311)Updating files:  89% (26087/29311)Updating files:  90% (26380/29311)Updating files:  91% (26674/29311)Updating files:  91% (26907/29311)Updating files:  92% (26967/29311)Updating files:  93% (27260/29311)Updating files:  94% (27553/29311)Updating files:  95% (27846/29311)Updating files:  96% (28139/29311)Updating files:  97% (28432/29311)Updating files:  98% (28725/29311)Updating files:  99% (29018/29311)Updating files: 100% (29311/29311)Updating files: 100% (29311/29311), done.
 [OK]   cloned into /home/runner/work/OpenBot/OpenBot/hermes-agent
-[OK]   hermes-agent HEAD: a9bab225
-[OK]   OpenBot (this repo) HEAD: f91205a
+[OK]   hermes-agent HEAD: f7373501
+[OK]   OpenBot (this repo) HEAD: 5ae9e74
 
 ==> Installing Hermes Agent (official installer from its README)
 
@@ -28,7 +28,7 @@ Updating files:  58% (17110/29286)Updating files:  59% (17279/29286)Updating f
 ✓ prerequisites ok (git, curl)
 → Installing the latest stable release (v0.23.6); --channel main follows every commit
 → Cloning https://github.com/NousResearch/hermes-agent.git (main) into /home/runner/.hermes/hermes-agent
-Cloning into '/home/runner/.hermes/.hermes-clone-976GNX/tree'...
+Cloning into '/home/runner/.hermes/.hermes-clone-5wjrTG/tree'...
 → Fetching v0.23.6
 → Checking out v0.23.6 (attempt 1 of 2)
 HEAD is now at a6d60eda2a fix(sessions): re-statement display covers JSON parts, carriers merged into it, /steer rows and exact prompt text
@@ -40,12 +40,12 @@ HEAD is now at a6d60eda2a fix(sessions): re-statement display covers JSON parts,
 → Installing dependencies (hash-verified via uv.lock)
 Preparing the isolated Hermes runtime…
 Using CPython 3.14.4 interpreter at: /usr/bin/python3.14
-Creating virtual environment at: 5c97bf958fc440e4a8bc0a09fa29f532
-Activate with: 5c97bf958fc440e4a8bc0a09fa29f532/bin/activate
-Resolved 5 packages in 0.95ms
-Prepared 4 packages in 82ms
-Installed 4 packages in 1ms
-Bytecode compiled 61 files in 93ms
+Creating virtual environment at: d8656c46103849d3803361cbcc356513
+Activate with: d8656c46103849d3803361cbcc356513/bin/activate
+Resolved 5 packages in 0.97ms
+Prepared 4 packages in 106ms
+Installed 4 packages in 2ms
+Bytecode compiled 61 files in 124ms
  + packaging==26.3
  + ruamel-yaml==0.18.16
  + tomli-w==1.2.0
@@ -64,22 +64,21 @@ Bytecode compiled 61 files in 93ms
   ffmpeg:  39.8%  48.1 MiB / 120.7 MiB
   ffmpeg:  43.1%  52.1 MiB / 120.7 MiB
   ffmpeg:  46.5%  56.1 MiB / 120.7 MiB
-  ffmpeg:  49.8%  60.2 MiB / 120.7 MiB
-  ffmpeg:  53.2%  64.2 MiB / 120.7 MiB
-  ffmpeg:  56.5%  68.2 MiB / 120.7 MiB
-  ffmpeg:  59.8%  72.2 MiB / 120.7 MiB
-  ffmpeg:  63.1%  76.2 MiB / 120.7 MiB
-  ffmpeg:  66.4%  80.2 MiB / 120.7 MiB
-  ffmpeg:  69.7%  84.2 MiB / 120.7 MiB
-  ffmpeg:  73.0%  88.2 MiB / 120.7 MiB
-  ffmpeg:  76.5%  92.4 MiB / 120.7 MiB
-  ffmpeg:  79.8%  96.4 MiB / 120.7 MiB
-  ffmpeg:  83.1%  100.4 MiB / 120.7 MiB
-  ffmpeg:  86.4%  104.4 MiB / 120.7 MiB
-  ffmpeg:  89.8%  108.4 MiB / 120.7 MiB
-  ffmpeg:  93.1%  112.4 MiB / 120.7 MiB
-  ffmpeg:  96.5%  116.6 MiB / 120.7 MiB
-  ffmpeg:  99.9%  120.6 MiB / 120.7 MiB
+  ffmpeg:  51.4%  62.1 MiB / 120.7 MiB
+  ffmpeg:  54.7%  66.1 MiB / 120.7 MiB
+  ffmpeg:  58.1%  70.1 MiB / 120.7 MiB
+  ffmpeg:  61.4%  74.1 MiB / 120.7 MiB
+  ffmpeg:  64.8%  78.2 MiB / 120.7 MiB
+  ffmpeg:  68.1%  82.2 MiB / 120.7 MiB
+  ffmpeg:  71.5%  86.3 MiB / 120.7 MiB
+  ffmpeg:  74.8%  90.3 MiB / 120.7 MiB
+  ffmpeg:  78.2%  94.4 MiB / 120.7 MiB
+  ffmpeg:  81.5%  98.5 MiB / 120.7 MiB
+  ffmpeg:  84.9%  102.5 MiB / 120.7 MiB
+  ffmpeg:  88.3%  106.6 MiB / 120.7 MiB
+  ffmpeg:  91.6%  110.6 MiB / 120.7 MiB
+  ffmpeg:  95.0%  114.6 MiB / 120.7 MiB
+  ffmpeg:  98.3%  118.6 MiB / 120.7 MiB
   ffmpeg: 100.0%  120.7 MiB / 120.7 MiB
   ffmpeg: 100.0%  120.7 MiB / 120.7 MiB
   ffmpeg: unpacking
@@ -101,7 +100,7 @@ Bytecode compiled 61 files in 93ms
   npm: unpacking
 ✓ npm
   pnpm:  20.0%  5.0 MiB / 24.9 MiB
-  pnpm:  40.1%  10.0 MiB / 24.9 MiB
+  pnpm:  40.0%  10.0 MiB / 24.9 MiB
   pnpm:  60.0%  14.9 MiB / 24.9 MiB
   pnpm:  80.0%  19.9 MiB / 24.9 MiB
   pnpm:  98.0%  24.4 MiB / 24.9 MiB
@@ -112,21 +111,21 @@ Bytecode compiled 61 files in 93ms
 ✓ pnpm
   python:   5.5%  4.0 MiB / 72.7 MiB
   python:  11.0%  8.0 MiB / 72.7 MiB
-  python:  16.6%  12.1 MiB / 72.7 MiB
+  python:  16.5%  12.0 MiB / 72.7 MiB
   python:  22.1%  16.1 MiB / 72.7 MiB
   python:  27.6%  20.1 MiB / 72.7 MiB
-  python:  33.1%  24.1 MiB / 72.7 MiB
-  python:  38.6%  28.1 MiB / 72.7 MiB
-  python:  44.1%  32.1 MiB / 72.7 MiB
-  python:  49.6%  36.1 MiB / 72.7 MiB
-  python:  55.1%  40.1 MiB / 72.7 MiB
-  python:  60.6%  44.1 MiB / 72.7 MiB
-  python:  66.1%  48.1 MiB / 72.7 MiB
-  python:  71.6%  52.1 MiB / 72.7 MiB
-  python:  77.2%  56.2 MiB / 72.7 MiB
-  python:  82.9%  60.3 MiB / 72.7 MiB
-  python:  88.4%  64.3 MiB / 72.7 MiB
-  python:  94.1%  68.5 MiB / 72.7 MiB
+  python:  33.2%  24.2 MiB / 72.7 MiB
+  python:  38.7%  28.2 MiB / 72.7 MiB
+  python:  44.4%  32.3 MiB / 72.7 MiB
+  python:  49.9%  36.3 MiB / 72.7 MiB
+  python:  55.4%  40.3 MiB / 72.7 MiB
+  python:  60.9%  44.3 MiB / 72.7 MiB
+  python:  66.5%  48.4 MiB / 72.7 MiB
+  python:  72.0%  52.4 MiB / 72.7 MiB
+  python:  77.5%  56.4 MiB / 72.7 MiB
+  python:  83.1%  60.5 MiB / 72.7 MiB
+  python:  88.7%  64.6 MiB / 72.7 MiB
+  python:  94.4%  68.6 MiB / 72.7 MiB
   python:  99.9%  72.6 MiB / 72.7 MiB
   python: 100.0%  72.7 MiB / 72.7 MiB
   python: 100.0%  72.7 MiB / 72.7 MiB
@@ -139,34 +138,34 @@ Bytecode compiled 61 files in 93ms
 Using CPython 3.14.9 interpreter at: /home/runner/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3
 Creating virtual environment at: venv
 Activate with: venv/bin/activate
-   Building hermes-agent @ file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/837b21080c2e45f788bdc466c381a421/workspace
+   Building hermes-agent @ file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/4ed82b85392c44c28e8b3eeab1602a40/workspace
 DEBUG Resolving build requirements
 Downloading pygments (1.2MiB)
-Downloading pillow (6.8MiB)
 Downloading google-api-python-client (16.0MiB)
-Downloading uvloop (4.2MiB)
 Downloading openai (1.6MiB)
-Downloading pydantic-core (2.1MiB)
-Downloading aiohttp (1.8MiB)
-Downloading pillow-heif (5.4MiB)
-Downloading cryptography (4.5MiB)
-Downloading resvg-py (1.3MiB)
-Downloading nemo-relay (10.6MiB)
 Downloading firecrawl-anydoc (3.3MiB)
+Downloading pydantic-core (2.1MiB)
+Downloading resvg-py (1.3MiB)
+Downloading cryptography (4.5MiB)
+Downloading aiohttp (1.8MiB)
+Downloading pillow (6.8MiB)
+Downloading nemo-relay (10.6MiB)
+Downloading pillow-heif (5.4MiB)
+Downloading uvloop (4.2MiB)
  Downloaded pygments
  Downloaded resvg-py
  Downloaded aiohttp
  Downloaded pydantic-core
- Downloaded firecrawl-anydoc
  Downloaded openai
+ Downloaded firecrawl-anydoc
  Downloaded uvloop
  Downloaded cryptography
  Downloaded pillow-heif
  Downloaded pillow
  Downloaded nemo-relay
- Downloaded google-api-python-client
 DEBUG Creating PEP 517 build environment
 DEBUG Calling `setuptools.build_meta.get_requires_for_build_editable()`
+ Downloaded google-api-python-client
 DEBUG running egg_info
 DEBUG creating hermes_agent.egg-info
 DEBUG writing hermes_agent.egg-info/PKG-INFO
@@ -179,32 +178,32 @@ DEBUG reading manifest file 'hermes_agent.egg-info/SOURCES.txt'
 DEBUG adding license file 'LICENSE'
 DEBUG writing manifest file 'hermes_agent.egg-info/SOURCES.txt'
 DEBUG Locking the source tree for setuptools
-DEBUG Calling `setuptools.build_meta.build_editable(__import__("os").fsdecode(b"/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW"), {}, None)`
+DEBUG Calling `setuptools.build_meta.build_editable(__import__("os").fsdecode(b"/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj"), {}, None)`
 DEBUG running editable_wheel
-DEBUG creating /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info
-DEBUG writing /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/PKG-INFO
-DEBUG writing dependency_links to /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/dependency_links.txt
-DEBUG writing entry points to /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/entry_points.txt
-DEBUG writing requirements to /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/requires.txt
-DEBUG writing top-level names to /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/top_level.txt
-DEBUG writing manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/SOURCES.txt'
-DEBUG reading manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/SOURCES.txt'
+DEBUG creating /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info
+DEBUG writing /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/PKG-INFO
+DEBUG writing dependency_links to /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/dependency_links.txt
+DEBUG writing entry points to /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/entry_points.txt
+DEBUG writing requirements to /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/requires.txt
+DEBUG writing top-level names to /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/top_level.txt
+DEBUG writing manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/SOURCES.txt'
+DEBUG reading manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/SOURCES.txt'
 DEBUG adding license file 'LICENSE'
-DEBUG writing manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent.egg-info/SOURCES.txt'
-DEBUG creating '/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent-0.0.0.dist-info'
-DEBUG creating /home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent-0.0.0.dist-info/WHEEL
+DEBUG writing manifest file '/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent.egg-info/SOURCES.txt'
+DEBUG creating '/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent-0.0.0.dist-info'
+DEBUG creating /home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent-0.0.0.dist-info/WHEEL
 DEBUG running build_py
 DEBUG running egg_info
-DEBUG creating /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info
-DEBUG writing /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/PKG-INFO
-DEBUG writing dependency_links to /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/dependency_links.txt
-DEBUG writing entry points to /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/entry_points.txt
-DEBUG writing requirements to /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/requires.txt
-DEBUG writing top-level names to /tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/top_level.txt
-DEBUG writing manifest file '/tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/SOURCES.txt'
-DEBUG reading manifest file '/tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/SOURCES.txt'
+DEBUG creating /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info
+DEBUG writing /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/PKG-INFO
+DEBUG writing dependency_links to /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/dependency_links.txt
+DEBUG writing entry points to /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/entry_points.txt
+DEBUG writing requirements to /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/requires.txt
+DEBUG writing top-level names to /tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/top_level.txt
+DEBUG writing manifest file '/tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/SOURCES.txt'
+DEBUG reading manifest file '/tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/SOURCES.txt'
 DEBUG adding license file 'LICENSE'
-DEBUG writing manifest file '/tmp/tmprdca_je1.build-temp/hermes_agent.egg-info/SOURCES.txt'
+DEBUG writing manifest file '/tmp/tmpxdaqssnb.build-temp/hermes_agent.egg-info/SOURCES.txt'
 DEBUG Editable install will be performed using a meta path finder.
 DEBUG 
 DEBUG Options like `package-data`, `include/exclude-package-data` or
@@ -212,14 +211,14 @@ DEBUG `packages.find.exclude/include` may have no effect.
 DEBUG 
 DEBUG adding '__editable___hermes_agent_0_0_0_finder.py'
 DEBUG adding '__editable__.hermes_agent-0.0.0.pth'
-DEBUG creating '/home/runner/.hermes/cache/uv/builds-v0/.tmpwNcQQW/.tmp-jziz6yp3/hermes_agent-0.0.0-0.editable-py3-none-any.whl' and adding '/tmp/tmpywhy7eqyhermes_agent-0.0.0-0.editable-py3-none-any.whl' to it
+DEBUG creating '/home/runner/.hermes/cache/uv/builds-v0/.tmpVd52cj/.tmp-43qlmz66/hermes_agent-0.0.0-0.editable-py3-none-any.whl' and adding '/tmp/tmp5b6tafj6hermes_agent-0.0.0-0.editable-py3-none-any.whl' to it
 DEBUG adding 'hermes_agent-0.0.0.dist-info/licenses/LICENSE'
 DEBUG adding 'hermes_agent-0.0.0.dist-info/METADATA'
 DEBUG adding 'hermes_agent-0.0.0.dist-info/WHEEL'
 DEBUG adding 'hermes_agent-0.0.0.dist-info/entry_points.txt'
 DEBUG adding 'hermes_agent-0.0.0.dist-info/top_level.txt'
 DEBUG adding 'hermes_agent-0.0.0.dist-info/RECORD'
-DEBUG /home/runner/.hermes/cache/uv/builds-v0/.tmpLBZrwi/lib/python3.14/site-packages/setuptools/command/editable_wheel.py:354: InformationOnly: Editable installation.
+DEBUG /home/runner/.hermes/cache/uv/builds-v0/.tmpxXztOS/lib/python3.14/site-packages/setuptools/command/editable_wheel.py:354: InformationOnly: Editable installation.
 DEBUG !!
 DEBUG 
 DEBUG         ********************************************************************************
@@ -229,10 +228,10 @@ DEBUG         ******************************************************************
 DEBUG 
 DEBUG !!
 DEBUG   with strategy, WheelFile(wheel_path, "w") as wheel_obj:
-      Built hermes-agent @ file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/837b21080c2e45f788bdc466c381a421/workspace
+      Built hermes-agent @ file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/4ed82b85392c44c28e8b3eeab1602a40/workspace
 Prepared 101 packages in 2.83s
-Installed 105 packages in 88ms
-Bytecode compiled 4770 files in 2.14s
+Installed 105 packages in 67ms
+Bytecode compiled 4770 files in 2.45s
  + agent-client-protocol==0.9.0
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
@@ -263,7 +262,7 @@ Bytecode compiled 4770 files in 2.14s
  + google-auth-oauthlib==1.5.0
  + googleapis-common-protos==1.75.5
  + h11==0.16.0
- + hermes-agent==0.0.0 (from file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/837b21080c2e45f788bdc466c381a421/workspace)
+ + hermes-agent==0.0.0 (from file:///home/runner/.hermes/installs/096885f0e90d3dd1/environments/4ed82b85392c44c28e8b3eeab1602a40/workspace)
  + httpcore==1.0.9
  + httpcore2==2.15.1
  + httplib2==0.32.0
@@ -348,54 +347,54 @@ Bytecode compiled 4770 files in 2.14s
   chromium:  14.1%  28.0 MiB / 198.4 MiB
   chromium:  16.1%  32.0 MiB / 198.4 MiB
   chromium:  18.1%  36.0 MiB / 198.4 MiB
-  chromium:  20.7%  41.0 MiB / 198.4 MiB
-  chromium:  22.7%  45.0 MiB / 198.4 MiB
-  chromium:  24.7%  49.0 MiB / 198.4 MiB
-  chromium:  26.7%  53.0 MiB / 198.4 MiB
-  chromium:  29.2%  58.0 MiB / 198.4 MiB
-  chromium:  31.2%  62.0 MiB / 198.4 MiB
-  chromium:  33.3%  66.0 MiB / 198.4 MiB
-  chromium:  36.2%  71.8 MiB / 198.4 MiB
-  chromium:  38.2%  75.8 MiB / 198.4 MiB
-  chromium:  40.2%  79.8 MiB / 198.4 MiB
-  chromium:  42.6%  84.6 MiB / 198.4 MiB
-  chromium:  44.7%  88.6 MiB / 198.4 MiB
-  chromium:  46.7%  92.6 MiB / 198.4 MiB
-  chromium:  49.1%  97.4 MiB / 198.4 MiB
-  chromium:  51.1%  101.4 MiB / 198.4 MiB
-  chromium:  53.1%  105.4 MiB / 198.4 MiB
-  chromium:  55.1%  109.4 MiB / 198.4 MiB
-  chromium:  57.2%  113.4 MiB / 198.4 MiB
-  chromium:  59.2%  117.4 MiB / 198.4 MiB
-  chromium:  61.2%  121.4 MiB / 198.4 MiB
-  chromium:  63.2%  125.4 MiB / 198.4 MiB
-  chromium:  65.2%  129.4 MiB / 198.4 MiB
-  chromium:  67.2%  133.4 MiB / 198.4 MiB
-  chromium:  69.2%  137.4 MiB / 198.4 MiB
-  chromium:  71.3%  141.4 MiB / 198.4 MiB
+  chromium:  20.2%  40.0 MiB / 198.4 MiB
+  chromium:  22.2%  44.0 MiB / 198.4 MiB
+  chromium:  24.2%  48.0 MiB / 198.4 MiB
+  chromium:  26.2%  52.0 MiB / 198.4 MiB
+  chromium:  28.2%  56.0 MiB / 198.4 MiB
+  chromium:  30.2%  60.0 MiB / 198.4 MiB
+  chromium:  32.3%  64.0 MiB / 198.4 MiB
+  chromium:  34.3%  68.0 MiB / 198.4 MiB
+  chromium:  36.3%  72.0 MiB / 198.4 MiB
+  chromium:  38.8%  77.0 MiB / 198.4 MiB
+  chromium:  40.8%  81.0 MiB / 198.4 MiB
+  chromium:  42.8%  85.0 MiB / 198.4 MiB
+  chromium:  44.8%  89.0 MiB / 198.4 MiB
+  chromium:  47.3%  93.8 MiB / 198.4 MiB
+  chromium:  49.3%  97.8 MiB / 198.4 MiB
+  chromium:  51.3%  101.8 MiB / 198.4 MiB
+  chromium:  53.3%  105.8 MiB / 198.4 MiB
+  chromium:  55.3%  109.8 MiB / 198.4 MiB
+  chromium:  57.3%  113.8 MiB / 198.4 MiB
+  chromium:  59.8%  118.6 MiB / 198.4 MiB
+  chromium:  62.3%  123.6 MiB / 198.4 MiB
+  chromium:  64.7%  128.4 MiB / 198.4 MiB
+  chromium:  66.7%  132.4 MiB / 198.4 MiB
+  chromium:  68.7%  136.4 MiB / 198.4 MiB
+  chromium:  70.8%  140.4 MiB / 198.4 MiB
   chromium:  73.3%  145.4 MiB / 198.4 MiB
   chromium:  75.3%  149.4 MiB / 198.4 MiB
-  chromium:  77.3%  153.4 MiB / 198.4 MiB
-  chromium:  79.3%  157.4 MiB / 198.4 MiB
-  chromium:  81.3%  161.4 MiB / 198.4 MiB
-  chromium:  83.4%  165.4 MiB / 198.4 MiB
-  chromium:  85.4%  169.4 MiB / 198.4 MiB
-  chromium:  87.8%  174.2 MiB / 198.4 MiB
+  chromium:  77.6%  154.0 MiB / 198.4 MiB
+  chromium:  79.6%  158.0 MiB / 198.4 MiB
+  chromium:  82.1%  162.8 MiB / 198.4 MiB
+  chromium:  84.1%  166.8 MiB / 198.4 MiB
+  chromium:  86.1%  170.8 MiB / 198.4 MiB
+  chromium:  88.1%  174.8 MiB / 198.4 MiB
   chromium:  90.1%  178.8 MiB / 198.4 MiB
   chromium:  92.1%  182.8 MiB / 198.4 MiB
   chromium:  94.1%  186.8 MiB / 198.4 MiB
   chromium:  96.2%  190.8 MiB / 198.4 MiB
-  chromium:  98.2%  194.8 MiB / 198.4 MiB
+  chromium:  98.6%  195.6 MiB / 198.4 MiB
   chromium: 100.0%  198.4 MiB / 198.4 MiB
   chromium: 100.0%  198.4 MiB / 198.4 MiB
   chromium: unpacking
 ✓ chromium
   cua-driver:  14.0%  4.0 MiB / 28.7 MiB
-  cua-driver:  29.9%  8.6 MiB / 28.7 MiB
-  cua-driver:  43.9%  12.6 MiB / 28.7 MiB
-  cua-driver:  57.9%  16.6 MiB / 28.7 MiB
-  cua-driver:  72.4%  20.7 MiB / 28.7 MiB
-  cua-driver:  86.9%  24.9 MiB / 28.7 MiB
+  cua-driver:  28.5%  8.2 MiB / 28.7 MiB
+  cua-driver:  42.4%  12.2 MiB / 28.7 MiB
+  cua-driver:  58.4%  16.7 MiB / 28.7 MiB
+  cua-driver:  74.4%  21.3 MiB / 28.7 MiB
+  cua-driver:  91.0%  26.1 MiB / 28.7 MiB
   cua-driver: 100.0%  28.7 MiB / 28.7 MiB
   cua-driver: 100.0%  28.7 MiB / 28.7 MiB
   cua-driver: unpacking
@@ -406,11 +405,11 @@ Bytecode compiled 4770 files in 2.14s
 → Building the hermes command and apps
 Preparing the isolated Hermes runtime…
 Using CPython 3.14.9 interpreter at: /home/runner/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3
-Creating virtual environment at: f105b39fbdf34bbf98ebcf91975f29e3
-Activate with: f105b39fbdf34bbf98ebcf91975f29e3/bin/activate
-Resolved 5 packages in 0.92ms
-Installed 4 packages in 1ms
-Bytecode compiled 61 files in 114ms
+Creating virtual environment at: e89afc8604b44889a88a00adcf7c3d48
+Activate with: e89afc8604b44889a88a00adcf7c3d48/bin/activate
+Resolved 5 packages in 0.86ms
+Installed 4 packages in 2ms
+Bytecode compiled 61 files in 127ms
  + packaging==26.3
  + ruamel-yaml==0.18.16
  + tomli-w==1.2.0
@@ -420,13 +419,13 @@ node-deps: installing workspace dependencies with pnpm (ui-tui, web)...
 Scope: 4 of 8 workspace projects
 . preinstall$ node -e "const ua=(process.env.npm_config_user_agent||'').split(' ')[0];let pin,why;try{pin=require('./pm/lock.json').packages.pnpm.version}catch(e){why=e.code||e.message}if(typeof pin==='string'&&ua==='pnpm/'+pin)process.exit(0);console.error(typeof pin==='string'?'This repository installs with pnpm '+pin+' (pm/lock.json), found '+(ua||'no user agent')+': source ./activate (PowerShell: . ./activate.ps1) provides it, then run pnpm install --frozen-lockfile':'pm/lock.json pins no pnpm'+(why?' ('+why+')':'')+': restore it from git');process.exit(1)"
 . preinstall: Done
-Downloading lefthook-linux-x64@2.2.1: 0.00 B/5.50 MB
 Packages are hard linked from the content-addressable store to the virtual store.
   Content-addressable store is at: /home/runner/.hermes/cache/pnpm/store/v11
   Virtual store is at:             node_modules/.pnpm
-Downloading @rolldown/binding-linux-x64-gnu@1.2.13: 0.00 B/8.18 MB
 Downloading three@0.180.0: 0.00 B/7.75 MB
-Progress: resolved 550, reused 0, downloaded 533, added 512
+Downloading @rolldown/binding-linux-x64-gnu@1.2.13: 0.00 B/8.18 MB
+Downloading lefthook-linux-x64@2.2.1: 0.00 B/5.50 MB
+Progress: resolved 550, reused 0, downloaded 437, added 416
 Packages: +550
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Progress: resolved 550, reused 0, downloaded 550, added 550, done
@@ -439,7 +438,7 @@ Progress: resolved 550, reused 0, downloaded 550, added 550, done
 . postinstall: Done
 . prepare$ node -e "const {existsSync}=require('fs');const {spawnSync}=require('child_process');if(existsSync('.git'))spawnSync('lefthook',['install'],{stdio:'inherit',shell:true})"
 . prepare: sync hooks: ✔️(pre-commit)
-. prepare: (node:3028) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+. prepare: (node:3324) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
 . prepare: (Use `node --trace-deprecation ...` to show where the warning was created)
 . prepare: Done
 Lockfile is up to date, resolution step is skipped
@@ -459,12 +458,12 @@ devDependencies:
 + typescript 6.0.3
 + typescript-eslint 8.71.1
 
-Done in 2.9s using pnpm v12.15.0
+Done in 2.5s using pnpm v12.15.0
   → Building the TUI…
 
-  ...../tmp/hermes-tui-YwCQEf/.tui-build-Sa89UQ/product/dist/entry.js  4.1mb ⚠️
+  ...../tmp/hermes-tui-2cIYNP/.tui-build-0XUPlK/product/dist/entry.js  4.1mb ⚠️
 
-⚡ Done in 191ms
+⚡ Done in 241ms
 built /home/runner/.hermes/hermes-agent/ui-tui/dist/entry.js
   → Building the web UI…
 [36mvite v8.3.4 [32mbuilding client environment for production...[36m[39m
@@ -472,53 +471,53 @@ transforming...
 ✓ 2304 modules transformed.
 rendering chunks...
 computing gzip size...
-hermes_cli/.web_dist-build-KqbQo3/product/index.html                                1.48 kB │ gzip:   0.62 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/xterm-BrP-ENHg.css                 3.93 kB │ gzip:   1.01 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/index-DV6twp3Z.css               113.97 kB │ gzip:  17.80 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/profile-id-CCLPy9ma.js             0.05 kB │ gzip:   0.06 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/usePageHeader-6mz-IpKe.js          0.29 kB │ gzip:   0.23 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/utils-CIF9ZYzj.js                  0.53 kB │ gzip:   0.29 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/rolldown-runtime-CbXtAM7H.js       0.58 kB │ gzip:   0.36 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/DeleteConfirmDialog-BP2ph4_x.js    0.61 kB │ gzip:   0.38 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/useModalBehavior-DS_ReodJ.js       0.62 kB │ gzip:   0.39 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/clipboard-owkvc3zk.js              0.73 kB │ gzip:   0.44 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/terminal-font-refit-Dmois6_8.js    0.83 kB │ gzip:   0.44 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/mcp-server-create-B0VgoYzF.js      0.92 kB │ gzip:   0.46 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/learn-handoff-xB48Y93T.js          1.73 kB │ gzip:   0.85 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/LoadErrorNotice-C_jiwAuJ.js        1.74 kB │ gzip:   0.90 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/DocsPage-Bganwej-.js               1.96 kB │ gzip:   1.08 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ConfirmDialog-CuPITlfI.js          2.10 kB │ gzip:   1.01 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/PairingPage-DX-r_Cid.js            4.89 kB │ gzip:   1.67 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/LogsPage-DyKdWjGA.js               7.50 kB │ gzip:   3.29 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/FilesPage-BieEbunP.js             10.16 kB │ gzip:   3.35 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ModelReloadConfirm-C4UJ6nqI.js    12.94 kB │ gzip:   4.93 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/WebhooksPage-DgV-ijNW.js          13.54 kB │ gzip:   4.25 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ProfileBuilderPage-CaioXw_s.js    14.88 kB │ gzip:   4.50 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/McpPage-DhsXucSr.js               17.82 kB │ gzip:   5.22 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ConfigPage-Dch6JhPp.js            18.00 kB │ gzip:   6.02 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/AnalyticsPage-BBG3cSG7.js         20.18 kB │ gzip:   6.05 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ProfilesPage-DQipX0Ed.js          26.59 kB │ gzip:   7.61 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/EnvPage-B2uWzzr3.js               29.75 kB │ gzip:   7.95 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ModelsPage-qNuKtpGy.js            34.99 kB │ gzip:  10.85 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/PluginsPage-DbQ7TUoH.js           37.31 kB │ gzip:  11.09 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ChannelsPage-4iQR4at3.js          41.80 kB │ gzip:  11.86 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/SkillsPage-BFYcvmTf.js            44.99 kB │ gzip:  12.88 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/CronPage-DPS-sBgS.js              45.50 kB │ gzip:  14.71 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/SessionsPage-DxeemZ1G.js          49.61 kB │ gzip:  15.07 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/vendor-BCL4iVsg.js                51.63 kB │ gzip:  18.36 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ChatPage-Cz7xvBJ_.js              54.87 kB │ gzip:  19.22 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/api-CaVFllpZ.js                   55.12 kB │ gzip:  14.56 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/SystemPage-C4uO0OEk.js            71.21 kB │ gzip:  21.25 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/index-CGgiTKfq.js                100.22 kB │ gzip:  34.12 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/react-vendor-R7IuHd60.js         257.67 kB │ gzip:  81.90 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/ui-DA12QuKg.js                   292.18 kB │ gzip:  95.48 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/xterm-DL6ywjCu.js                473.46 kB │ gzip: 122.31 kB
-hermes_cli/.web_dist-build-KqbQo3/product/assets/i18n-C04EtZy8.js                 518.56 kB │ gzip: 155.88 kB
+hermes_cli/.web_dist-build-MRWgPc/product/index.html                                1.48 kB │ gzip:   0.62 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/xterm-BrP-ENHg.css                 3.93 kB │ gzip:   1.01 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/index-DV6twp3Z.css               113.97 kB │ gzip:  17.80 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/profile-id-CCLPy9ma.js             0.05 kB │ gzip:   0.06 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/usePageHeader-6mz-IpKe.js          0.29 kB │ gzip:   0.23 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/utils-CIF9ZYzj.js                  0.53 kB │ gzip:   0.29 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/rolldown-runtime-CbXtAM7H.js       0.58 kB │ gzip:   0.36 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/DeleteConfirmDialog-BP2ph4_x.js    0.61 kB │ gzip:   0.38 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/useModalBehavior-DS_ReodJ.js       0.62 kB │ gzip:   0.39 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/clipboard-owkvc3zk.js              0.73 kB │ gzip:   0.44 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/terminal-font-refit-Dmois6_8.js    0.83 kB │ gzip:   0.44 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/mcp-server-create-B0VgoYzF.js      0.92 kB │ gzip:   0.46 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/learn-handoff-xB48Y93T.js          1.73 kB │ gzip:   0.85 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/LoadErrorNotice-C_jiwAuJ.js        1.74 kB │ gzip:   0.90 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/DocsPage-Bganwej-.js               1.96 kB │ gzip:   1.08 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ConfirmDialog-CuPITlfI.js          2.10 kB │ gzip:   1.01 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/PairingPage-DX-r_Cid.js            4.89 kB │ gzip:   1.67 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/LogsPage-DyKdWjGA.js               7.50 kB │ gzip:   3.29 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/FilesPage-BieEbunP.js             10.16 kB │ gzip:   3.35 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ModelReloadConfirm-C4UJ6nqI.js    12.94 kB │ gzip:   4.93 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/WebhooksPage-DgV-ijNW.js          13.54 kB │ gzip:   4.25 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ProfileBuilderPage-CaioXw_s.js    14.88 kB │ gzip:   4.50 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/McpPage-DhsXucSr.js               17.82 kB │ gzip:   5.22 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ConfigPage-Dch6JhPp.js            18.00 kB │ gzip:   6.02 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/AnalyticsPage-BBG3cSG7.js         20.18 kB │ gzip:   6.05 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ProfilesPage-DQipX0Ed.js          26.59 kB │ gzip:   7.61 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/EnvPage-B2uWzzr3.js               29.75 kB │ gzip:   7.95 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ModelsPage-qNuKtpGy.js            34.99 kB │ gzip:  10.85 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/PluginsPage-DbQ7TUoH.js           37.31 kB │ gzip:  11.09 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ChannelsPage-4iQR4at3.js          41.80 kB │ gzip:  11.86 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/SkillsPage-BFYcvmTf.js            44.99 kB │ gzip:  12.88 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/CronPage-DPS-sBgS.js              45.50 kB │ gzip:  14.71 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/SessionsPage-DxeemZ1G.js          49.61 kB │ gzip:  15.07 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/vendor-BCL4iVsg.js                51.63 kB │ gzip:  18.36 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ChatPage-Cz7xvBJ_.js              54.87 kB │ gzip:  19.22 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/api-CaVFllpZ.js                   55.12 kB │ gzip:  14.56 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/SystemPage-C4uO0OEk.js            71.21 kB │ gzip:  21.25 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/index-CGgiTKfq.js                100.22 kB │ gzip:  34.12 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/react-vendor-R7IuHd60.js         257.67 kB │ gzip:  81.90 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/ui-DA12QuKg.js                   292.18 kB │ gzip:  95.48 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/xterm-DL6ywjCu.js                473.46 kB │ gzip: 122.31 kB
+hermes_cli/.web_dist-build-MRWgPc/product/assets/i18n-C04EtZy8.js                 518.56 kB │ gzip: 155.88 kB
 
-[32m✓ built in 4.50s[39m
-[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 4.2s of this 4.5s build (94%).
+[32m✓ built in 5.34s[39m
+[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 5.0s of this 5.3s build (95%).
 The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
-  - plugin @rolldown/plugin-babel transform (88%, 3.9s, 84 calls)
+  - plugin @rolldown/plugin-babel transform (89%, 4.7s, 84 calls)
 Additional callback time came from the callbacks below and from callbacks under 1s.
 1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:
   - plugin @tailwindcss/vite:generate:build transform (2 calls)
@@ -560,7 +559,7 @@ built /home/runner/.hermes/hermes-agent/hermes_cli/web_dist/index.html
 [WARN] No model key found in the Codespace environment. Add OPENAI_API_KEY (or ANTHROPIC_API_KEY) as a Codespace secret, then re-run: bash setup.sh
 
 ==> bun install
-[0.06ms] ".env"
+[0.07ms] ".env"
 bun install v1.4.5 (a7733435c)
 
 + @biomejs/biome@2.5.10
@@ -576,27 +575,26 @@ bun install v1.4.5 (a7733435c)
 + yaml@2.9.0
 + playwright-core@1.62.1
 
-1253 packages installed [19.20s]
+1253 packages installed [8.08s]
 [OK]   bun install finished
 
 ==> Starting OpenBot in the background
-[OK]   scripts/start.sh launched in background (PID 3323)
-[WARN] Image pulls and first start can take several minutes; watch openbot-start.log
+[WARN] SKIP_OPENBOT_START=1, not starting
 SETUP_REPORT.md written to /home/runner/work/OpenBot/OpenBot/SETUP_REPORT.md
 # Setup report
 
-Generated: 2026-12-04T19:17:31Z
+Generated: 2026-12-04T22:11:12Z
 
 ## Components
 
 | Check | Result |
 | --- | --- |
-| OpenBot (this repo) | f91205a |
+| OpenBot (this repo) | 5ae9e74 |
 | OpenBot dependencies | installed |
 | OpenBot app (3010) | HTTP 000000 on :3010 |
 | OpenBot server (3001) | HTTP 000000 on :3001 |
 | OpenBot docker services |  |
-| hermes-agent clone | a9bab225 |
+| hermes-agent clone | f7373501 |
 | hermes CLI | Hermes Agent v0.23.6 (2026.9.24) · stable · local a6d60eda2aa6 |
 | bun | 1.4.5 |
 | docker | Docker version 29.4.2, build 055a478 |
