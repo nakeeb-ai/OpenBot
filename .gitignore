@@ -70,3 +70,7 @@ openbot.pid
 SETUP_REPORT.md
 .openbot-installation-id
 .env.openbot-installation-id
+# Autonomous pipeline generated media outputs (kept local; reports/ tracked)
+pipelines/*/runs/
+review/
+publish/

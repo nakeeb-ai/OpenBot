@@ -193,6 +193,8 @@ services:
       # Where a ChatGPT plan's model calls go: the LangGraph harness that holds the plan's token
       # store, by name. Empty on every other sign-in. The token falls back to MANAGED_AGENT_TOKEN.
       CHATGPT_PLAN_HARNESS_URL: ${CHATGPT_PLAN_HARNESS_URL:-}
+      # Allow OpenBot server to call the Hermes AG-UI adapter on the Compose network
+      AGENT_ENDPOINT_ALLOWED_HOSTS: ${AGENT_ENDPOINT_ALLOWED_HOSTS:-hermes-agui-adapter:8765,localhost:8765,127.0.0.1:8765}
       CHATGPT_PLAN_HARNESS_TOKEN: ${CHATGPT_PLAN_HARNESS_TOKEN:-}
       # These three have a container address only the deployment knows, so they take the shape
       # `OPENAI_CONTAINER_BASE_URL` already has on the Bots below: the container's own address when
@@ -861,6 +863,26 @@ networks:
   # Everything else, which is where `default` already put it. Named here only so that adding a
   # service without a `networks:` key keeps landing beside the Bots rather than beside the database.
   default:
+
+  hermes-agui-adapter:
+    profiles: ["openbot"]
+    build:
+      context: ./services/hermes-agui-adapter
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${HERMES_ADAPTER_PORT:-8765}:8765"
+    environment:
+      HERMES_SPACE_URL: ${HERMES_SPACE_URL:-https://nakeeb-ai-hermes.hf.space}
+      HF_TOKEN: ${HF_TOKEN:-}
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+      ADAPTER_MAX_REVIEW_ROUNDS: ${ADAPTER_MAX_REVIEW_ROUNDS:-3}
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
 
 volumes:
   postgres-data:

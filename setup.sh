@@ -109,6 +109,17 @@ add_env() {
   local key="$1" val="$2"
   if grep -qE "^${key}=.+" .env; then
     ok "$key already set in .env"
+  elif grep -qE "^#?[[:space:]]*${key}=[[:space:]]*$" .env; then
+    python3 -c '
+import re, sys
+from pathlib import Path
+k, v = sys.argv[1], sys.argv[2]
+p = Path(".env")
+txt = p.read_text(encoding="utf-8")
+txt = re.sub(rf"^#?[ \t]*{re.escape(k)}=[ \t]*$", f"{k}={v}", txt, count=1, flags=re.M)
+p.write_text(txt, encoding="utf-8")
+' "$key" "$val"
+    ok "$key populated in .env (value not printed)"
   else
     printf '\n%s=%s\n' "$key" "$val" >> .env
     ok "$key written to .env (value not printed)"
@@ -119,6 +130,15 @@ add_env() {
 add_env INTELLIGENCE_API_URL "https://api.intelligence.copilotkit.ai"
 add_env INTELLIGENCE_GATEWAY_WS_URL "wss://realtime.intelligence.copilotkit.ai"
 
+# Propagate CopilotKit Intelligence key from Codespace secrets (required by server on :3001)
+if [ -n "${CPK_INTELLIGENCE_API_KEY:-}" ]; then
+  add_env CPK_INTELLIGENCE_API_KEY "$CPK_INTELLIGENCE_API_KEY"
+elif [ -n "${INTELLIGENCE_API_KEY:-}" ]; then
+  add_env CPK_INTELLIGENCE_API_KEY "$INTELLIGENCE_API_KEY"
+else
+  warn "CPK_INTELLIGENCE_API_KEY not found. OpenBot server (:3001) requires it; add CPK_INTELLIGENCE_API_KEY as a Codespace secret or run: npx --yes copilotkit@latest login --device && npx --yes copilotkit@latest project select"
+fi
+
 if [ -n "${OPENAI_API_KEY:-}" ]; then
   add_env OPENAI_API_KEY "$OPENAI_API_KEY"
 elif [ -n "${ANTHROPIC_API_KEY:-}" ]; then
@@ -128,10 +148,12 @@ else
   warn "No model key found in the Codespace environment. Add OPENAI_API_KEY (or ANTHROPIC_API_KEY) as a Codespace secret, then re-run: bash setup.sh"
 fi
 
-# Optional OpenAI-compatible endpoint settings and extra provider keys (values never printed).
-# Works with OpenRouter, Groq, NVIDIA NIM, Hugging Face router, or any /v1 gateway:
-#   OPENAI_BASE_URL=https://openrouter.ai/api/v1   BOT_MODEL=provider/model-name
-for k in OPENAI_BASE_URL BOT_MODEL OPENROUTER_API_KEY GROQ_API_KEY NVIDIA_API_KEY HF_TOKEN MISTRAL_API_KEY; do
+# Allow OpenBot to reach the local Hermes AG-UI adapter
+add_env AGENT_ENDPOINT_ALLOWED_HOSTS "${AGENT_ENDPOINT_ALLOWED_HOSTS:-hermes-agui-adapter:8765,localhost:8765,127.0.0.1:8765}"
+add_env HERMES_SPACE_URL "${HERMES_SPACE_URL:-https://nakeeb-ai-hermes.hf.space}"
+
+# Optional OpenAI-compatible endpoint settings, team/Hermes keys, and media/publishing keys (values never printed).
+for k in OPENAI_BASE_URL BOT_MODEL OPENROUTER_API_KEY GROQ_API_KEY NVIDIA_API_KEY HF_TOKEN MISTRAL_API_KEY PEXELS_API_KEY PIXABAY_API_KEY YOUTUBE_CLIENT_ID YOUTUBE_CLIENT_SECRET YOUTUBE_REFRESH_TOKEN TIKTOK_ACCESS_TOKEN; do
   if [ -n "${!k:-}" ]; then
     add_env "$k" "${!k}"
   fi
