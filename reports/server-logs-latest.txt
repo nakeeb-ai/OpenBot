@@ -1,0 +1,1 @@
+validating /home/runner/work/OpenBot/OpenBot/docker-compose.yml: networks.hermes-agui-adapter additional properties 'environment', 'healthcheck', 'ports', 'profiles', 'restart', 'build' not allowed

@@ -7,12 +7,6 @@ OpenBot
 [31m  Composio: apps are unavailable this run. Composio project setup did not complete. Sign in with npx --yes copilotkit@latest login, then run bun run setup:composio again. Use a CLI release that supports integrations composio provision and a CopilotKit deployment with the hosted provisioning service enabled; check network access. If .env.composio.lock remains after an interruption, remove it only after confirming no provision command is running. The saved installation identity will be reused.[0m
 [2m1/4  Docker services[0m
 [2m  OpenBot images: v1.2.4[0m
-[32m  agent-computer ready[0m
-[32m  agent-langgraph-agui ready[0m
-[32m  agent-langgraph-ts ready[0m
-[32m  managed coworker endpoint: http://127.0.0.1:4201/[0m
-[2m2/4  Server[0m
-[2m  a secret was generated this run, so the server is restarted to pick it up[0m
-[31m  server never answered as OpenBot on port 3001[0m
-[31m  Either it failed to start, or that port belongs to another process.[0m
-[31m  Log: docker compose logs server[0m
+[2m  Could not fetch the OpenBot images at v1.2.4 (/home/runner/work/OpenBot/OpenBot/.logs/pull.log). Using the copies on this machine.[0m
+validating /home/runner/work/OpenBot/OpenBot/docker-compose.yml: networks.hermes-agui-adapter additional properties 'environment', 'healthcheck', 'ports', 'profiles', 'restart', 'build' not allowed
+[31m  The Docker services did not start. The OpenBot images are at v1.2.4 (backend-images.env).[0m
