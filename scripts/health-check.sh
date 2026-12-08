@@ -30,6 +30,22 @@ BUN_STATUS="$(command -v bun >/dev/null 2>&1 && bun --version || echo 'not found
 DOCKER_STATUS="$(command -v docker >/dev/null 2>&1 && docker --version || echo 'not found')"
 COMPOSE_STATUS="$(docker compose version --short 2>/dev/null || echo 'not found')"
 
+SUPERVISOR_STATUS="not running"
+if bash "$REPO_ROOT/scripts/supervisor.sh" status > "$REPO_ROOT/.logs/supervisor-status.txt" 2>/dev/null; then
+  SUPERVISOR_STATUS="all services running"
+else
+  SUPERVISOR_STATUS="$(head -n 1 "$REPO_ROOT/.logs/supervisor-status.txt" 2>/dev/null || echo 'not running')"
+fi
+
+HERMES_GATEWAY_STATUS="not running"
+GATEWAY_PID="$(pgrep -f 'hermes gateway run' 2>/dev/null | head -n1 || true)"
+[ -n "$GATEWAY_PID" ] && HERMES_GATEWAY_STATUS="running (pid $GATEWAY_PID)"
+
+TELEGRAM_TOKEN="not configured"
+if [ -f "$HOME/.hermes/.env" ] && grep -qE '^TELEGRAM_BOT_TOKEN=.' "$HOME/.hermes/.env" 2>/dev/null; then
+  TELEGRAM_TOKEN="configured in ~/.hermes/.env (value never printed)"
+fi
+
 MISSING_SECRETS=""
 [ -n "${OPENAI_API_KEY:-}" ] || [ -n "${ANTHROPIC_API_KEY:-}" ] || MISSING_SECRETS="${MISSING_SECRETS}OPENAI_API_KEY (or ANTHROPIC_API_KEY) "
 
@@ -49,13 +65,19 @@ Generated: $(date -u '+%Y-%m-%dT%H:%M:%SZ')
 | OpenBot docker services | $RESULT_COMPOSE |
 | hermes-agent clone | $(git -C "$REPO_ROOT/hermes-agent" rev-parse --short HEAD 2>/dev/null || echo missing) |
 | hermes CLI | $HERMES_STATUS |
+| supervisor | $SUPERVISOR_STATUS |
+| hermes gateway (Telegram owner) | $HERMES_GATEWAY_STATUS |
+| Telegram token | $TELEGRAM_TOKEN |
+| Telegram connection mode | long polling, owned by the hermes-gateway service (OpenBot calls Hermes as its backend agent) |
 | bun | $BUN_STATUS |
 | docker | $DOCKER_STATUS |
 | docker compose | $COMPOSE_STATUS |
 
 ## Missing secrets (names only, values are never printed)
 
-${MISSING_SECRETS:-none detected in the environment}
+${MISSING_SECRETS:-none detected in the environment}${MISSING_SECRETS:+
+}
+$([ -n "${HERMES_TELEGRAM_BOT_TOKEN:-}" ] || [ -f "$HOME/.hermes/.env" ] && grep -qE '^TELEGRAM_BOT_TOKEN=.' "$HOME/.hermes/.env" 2>/dev/null || echo "HERMES_TELEGRAM_BOT_TOKEN (add as a Codespace secret, then re-run: bash setup.sh)")
 
 ## Next manual steps
 

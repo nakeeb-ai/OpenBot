@@ -8,7 +8,8 @@
 #   4. installs the Hermes CLI via the official installer,
 #   5. prepares .env from .env.example plus Codespace secrets (values never printed),
 #   6. runs bun install,
-#   7. starts OpenBot in the background with nohup,
+#   7. starts OpenBot (and, when a Telegram token is wired, the Hermes gateway)
+#      under scripts/supervisor.sh so both restart on crash,
 #   8. runs health checks and writes SETUP_REPORT.md.
 #
 # Runs automatically on Codespace creation (via .devcontainer/devcontainer.json).
@@ -137,6 +138,28 @@ for k in OPENAI_BASE_URL BOT_MODEL OPENROUTER_API_KEY GROQ_API_KEY NVIDIA_API_KE
   fi
 done
 
+# --- Telegram wiring: the Hermes gateway owns the bot connection ------------
+# The token lives only in ~/.hermes/.env (outside the repo, chmod 600); it is never
+# printed, written to a tracked file, or committed. OpenBot never reads it: OpenBot
+# talks to Hermes as its backend agent, and Hermes long-polls Telegram.
+TELEGRAM_ENABLED=0
+HERMES_ENV_FILE="$HOME/.hermes/.env"
+TELEGRAM_TOKEN_VALUE="${HERMES_TELEGRAM_BOT_TOKEN:-${TELEGRAM_BOT_TOKEN:-}}"
+if [ -n "$TELEGRAM_TOKEN_VALUE" ]; then
+  mkdir -p "$HOME/.hermes"
+  touch "$HERMES_ENV_FILE"
+  if grep -qE '^TELEGRAM_BOT_TOKEN=.' "$HERMES_ENV_FILE"; then
+    ok "Telegram token already present in ~/.hermes/.env (value not printed)"
+  else
+    printf '\nTELEGRAM_BOT_TOKEN=%s\n' "$TELEGRAM_TOKEN_VALUE" >> "$HERMES_ENV_FILE"
+    ok "Telegram token written to ~/.hermes/.env (value not printed)"
+  fi
+  chmod 600 "$HERMES_ENV_FILE"
+  TELEGRAM_ENABLED=1
+else
+  warn "HERMES_TELEGRAM_BOT_TOKEN not set; Telegram wiring skipped. Add it as a Codespace secret, then re-run: bash setup.sh"
+fi
+
 # ---------------------------------------------------------------------------
 # 6. Install dependencies and build
 # ---------------------------------------------------------------------------
@@ -148,20 +171,19 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# 7. Start OpenBot in the background (nohup)
+# 7. Start services under the supervisor (restart on crash, no terminal needed)
 # ---------------------------------------------------------------------------
-say "Starting OpenBot in the background"
+say "Starting OpenBot (and the Hermes gateway when Telegram is wired) under scripts/supervisor.sh"
 if [ "${SKIP_OPENBOT_START:-}" = "1" ]; then
   warn "SKIP_OPENBOT_START=1, not starting"
+elif [ "${SKIP_SUPERVISOR_START:-}" = "1" ]; then
+  warn "SKIP_SUPERVISOR_START=1, not starting"
 else
-  if curl -sf -o /dev/null --max-time 3 http://localhost:3010 2>/dev/null; then
-    ok "OpenBot app already answering on port 3010"
-  else
-    nohup bash scripts/start.sh > "$REPO_ROOT/openbot-start.log" 2>&1 < /dev/null &
-    echo $! > "$REPO_ROOT/openbot.pid"
-    ok "scripts/start.sh launched in background (PID $(cat "$REPO_ROOT/openbot.pid" 2>/dev/null || echo '?'))"
-    warn "Image pulls and first start can take several minutes; watch openbot-start.log"
+  bash "$REPO_ROOT/scripts/supervisor.sh" start openbot
+  if [ "$TELEGRAM_ENABLED" = "1" ]; then
+    bash "$REPO_ROOT/scripts/supervisor.sh" start hermes-gateway
   fi
+  bash "$REPO_ROOT/scripts/supervisor.sh" status || true
 fi
 
 # ---------------------------------------------------------------------------

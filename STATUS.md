@@ -41,6 +41,21 @@ Names only; values are never printed, stored in tracked files by automation, or 
 | `MISTRAL_API_KEY` | Hermes (if you pick Mistral as provider) | Optional; pick any provider |
 | `OPENROUTER_API_KEY` | Hermes (alternative provider) | Optional |
 | `NOUS_PORTAL` | Hermes (alternative) | Or run `hermes setup --portal` OAuth instead of a key |
+| `HERMES_TELEGRAM_BOT_TOKEN` | Hermes Telegram gateway | Connects your bot. Written by `setup.sh` to `~/.hermes/.env` (chmod 600, outside the repo); never committed or printed |
+
+## Telegram connection: who owns the bot
+
+Exactly one service touches the Telegram API: the **hermes-gateway** service (long polling — a Codespace has no stable public webhook URL). `setup.sh` copies the token from the Codespace secret into `~/.hermes/.env`; OpenBot never reads it and never polls Telegram — it reaches Hermes as its backend agent instead. This is what prevents the two apps from fighting over the same bot token.
+
+## How services stay running
+
+`scripts/supervisor.sh` keeps services alive across crashes (no open terminal needed):
+
+- Start everything: `bash scripts/supervisor.sh start`
+- Status: `bash scripts/supervisor.sh status`
+- Stop: `bash scripts/supervisor.sh stop`
+- Service definitions: `scripts/supervisor.conf` (`openbot` and `hermes-gateway`; the gateway only runs once `TELEGRAM_BOT_TOKEN` is present in `~/.hermes/.env`)
+- Per-service logs and pidfiles: `.logs/supervisor/` (gitignored)
 
 Not secrets but required, one-time and interactive: a free CopilotKit account sign-in (`npx --yes copilotkit@latest login --device` at the repo root, then `project select`, then `bun scripts/setup-learning.ts`).
 
